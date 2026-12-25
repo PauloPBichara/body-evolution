@@ -24,7 +24,8 @@ h3{font-size:17px;margin:0 0 6px}
 .legend{display:flex;flex-wrap:wrap;gap:4px 14px;padding:2px 6px;font-size:13px}
 .lg{display:inline-flex;align-items:center;gap:5px}
 .note{font-size:14px;background:#f1f4f8;border-left:4px solid #0B4F9E;padding:8px 10px;margin:10px 0;border-radius:4px}
-.phases{display:grid;grid-template-columns:1fr;gap:10px}
+.phases{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+.phase{min-width:0;overflow-x:auto}
 .phase{background:#fff;border:1px solid #d9dde1;border-radius:10px;padding:10px}
 .phase.strong{border:2px solid #0B4F9E}
 .gapnote{margin:4px 0;padding:6px 10px;background:#eeeeee;border-radius:6px;color:#444;font-size:14px}
@@ -70,7 +71,7 @@ ul{margin:4px 0 4px 18px;padding:0}
 @media (min-width:760px){
  .cards{grid-template-columns:repeat(4,1fr)}
  .cval{font-size:42px}
- .phases{grid-template-columns:1fr 1fr}
+ .phases{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
  .gapnote{grid-column:1 / -1}
  main{padding:20px 20px 50px}
  .only-m{display:none}
